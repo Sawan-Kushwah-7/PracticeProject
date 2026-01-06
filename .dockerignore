@@ -1,0 +1,12 @@
+.next
+node_modules
+npm-debug.log
+.env
+.DS_Store
+.git
+dist
+coverage
+/.vscode
+*.local
+Dockerfile
+docker-compose.yml
